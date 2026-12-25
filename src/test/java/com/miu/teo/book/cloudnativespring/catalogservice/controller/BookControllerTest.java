@@ -1,6 +1,7 @@
 package com.miu.teo.book.cloudnativespring.catalogservice.controller;
 
 import com.miu.teo.book.cloudnativespring.catalogservice.exception.BookNotFoundException;
+import com.miu.teo.book.cloudnativespring.catalogservice.mapper.BookMapper;
 import com.miu.teo.book.cloudnativespring.catalogservice.service.BookService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -20,6 +21,9 @@ class BookControllerTest {
 
     @MockitoBean
     private BookService bookService;
+
+    @MockitoBean
+    private BookMapper bookMapper;
 
     @Test
     void whenGetNonExistingBook_thenReturn404() throws Exception {
