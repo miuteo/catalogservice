@@ -1,5 +1,11 @@
 # Getting Started
 
+## API documentation
+
+When the application is running locally on port 9001, open Swagger UI at
+http://localhost:9001/swagger-ui/index.html. The OpenAPI specification is available at
+http://localhost:9001/v3/api-docs.
+
 ### Chapter 2
 mvn spring-boot:build-image
 
