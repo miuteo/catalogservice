@@ -1,6 +1,6 @@
 package com.miu.teo.book.cloudnativespring.catalogservice.repository;
 
-import com.miu.teo.book.cloudnativespring.catalogservice.config.DataConfig;
+import com.miu.teo.book.cloudnativespring.catalogservice.config.SqlConfig;
 import com.miu.teo.book.cloudnativespring.catalogservice.domain.Book;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -17,7 +17,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 @DataJdbcTest
 @AutoConfigureTestDatabase(replace = AutoConfigureTestDatabase.Replace.NONE)
-@Import(DataConfig.class)
+@Import(SqlConfig.class)
 @ActiveProfiles("integration")
 public class BookRepositoryJdbcTests {
     @Autowired
